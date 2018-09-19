@@ -20,9 +20,14 @@ For authentication, we implemented the django built-in authentication system. Us
 - sensor simulate
 
 ## Usage:
+- url structure
 - users
 - sensors
-- sensor API, key
+
+In order to actually post data, sensors use a GET request to the url:
+`<base url>/add/<sensor_id> `
+along with an API key string and a decimal value. API keys are unique to each sensor, and any requests that do not use the valid API key for a given sensor are rejected. 
+
 <diagram of posting (GETting) data>
 
 ## Product:
