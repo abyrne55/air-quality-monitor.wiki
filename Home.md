@@ -27,3 +27,4 @@ For authentication, we implemented the django built-in authentication system. Us
 
 ## Product:
 - final product can be viewed @ <url>
+(lets make a test user that gets live data every 10s or whatever, so that profs can view a working example)
