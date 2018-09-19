@@ -1,22 +1,29 @@
 # EC463 Mini-Project: Air Quality Monitor
 
 ### Contributors:
-Anthony Byrne
-Huzefa Mandviwala
+- Anthony Byrne @abyrne55
+- Huzefa Mandviwala @HuzefaMandvi
 
 ## Goals:
-The goal of this project was to create and deploy an application for air monitoring devices within the household. These theoretical devices are either temperature or humidity monitors. 
+The goal of this project was to create and deploy an application for air monitoring devices within the household. These theoretical devices are either temperature or humidity monitors. The application should allow secure logging in, receive data from a user's sensors, and plot that data in a friendly way. 
 
 ## Methods:
-- django db, web, backend, auth
+We decided to use the django framework for this project. We thought that the project lent itself nicely to the Model-View-Controller method that django employs - an object-oriented approach where users own sensors and sensors own data points. To store this data, we utilized the built-in SQLite database which is already integrated with django. This database is populated via python scripts, based on the defined models (i.e. sensors and datapoints).
+
+The models we built are fairly simple. A *sensor* has a friendly name, an owner (a user on the site), an API key, a unit of measurement, and finally contains the data associated with it. For sanity, we also implemented a maximum and minimum value, defined by the user, which the sensor should operate within. If the sensor were to exceed these defined bounds, it would trigger a "malfunction" boolean, signifying that something has gone wrong.
+
+For authentication, we implemented the django built-in authentication system. Users can register on the website, and passwords are stored securely (hashed) in the backend. The admin user never has access to the raw text of a user's password, as this is unnecessary for authentication and unsecure.
+
+- django website structure
 - js frontend for graphs
 - deploy
+- sensor simulate
 
 ## Usage:
 - users
 - sensors
 - sensor API, key
-<diagram of posting data>
+<diagram of posting (GETting) data>
 
 ## Product:
 - final product can be viewed @ <url>
