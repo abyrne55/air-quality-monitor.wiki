@@ -18,8 +18,10 @@ We utilized a javascript library called chart.js in order to plot the incoming d
 
 Finally, in order to simulate a sensor, we wrote a simple python script. It randomly pings the API with sample data (between 0.0-100.0) on one of a few test sensors every 5-30 seconds. 
 
-In order to actually post data, sensors use a GET request to the url:
+In order to actually send data, a GET request is sent to the url:
+
 `<base url>/add/<sensor_id> `
+
 along with an API key string and a decimal value. API keys are unique to each sensor, and any requests that do not use the valid API key for a given sensor are rejected. 
 
 <diagram of posting (GETting) data>
