@@ -2,8 +2,9 @@
 
 ### Contributors:
 Anthony Byrne @abyrne55
-- Django frontend, website structure 
+- Django frontend, website structure
 - html templates
+- plotting data
 - testing
 - sensor simulator
 - authentication
