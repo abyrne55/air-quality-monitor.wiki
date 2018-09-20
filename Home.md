@@ -7,6 +7,12 @@
 ## Product:
 Final deployment can be viewed @ https://airqual.burpg.space/
 
+Sign in with test user to see sensor simulator working:
+
+Username: rhett
+
+Password: bostonuni
+
 ## Goals:
 The goal of this project was to create and deploy an application for air monitoring devices within the household. These theoretical devices are either temperature or humidity monitors. The application should allow secure logging in, receive data from a user's sensors, and plot that data in a friendly way. 
 
