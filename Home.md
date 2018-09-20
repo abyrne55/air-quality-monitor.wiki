@@ -1,13 +1,24 @@
 # EC463 Mini-Project: Air Quality Monitor
 
 ### Contributors:
-- Anthony Byrne @abyrne55
-- Huzefa Mandviwala @HuzefaMandvi
+Anthony Byrne @abyrne55
+- Django frontend, website structure 
+- html templates
+- testing
+- sensor simulator
+- authentication
+
+Huzefa Mandviwala @HuzefaMandvi
+- Django backend, SQLite db
+- sensor API 
+- documentation
+- Trello management
+- authentication
 
 ## Product:
 Final deployment can be viewed @ https://airqual.burpg.space/
 
-Sign in with test user to see sensor simulator working:
+Sign in with test user to see the sensor simulator working:
 
 Username: rhett
 
