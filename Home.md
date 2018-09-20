@@ -24,7 +24,7 @@ In order to actually send data, a GET request is sent to the url:
 
 along with an API key string and a decimal value. API keys are unique to each sensor, and any requests that do not use the valid API key for a given sensor are rejected. 
 
-<diagram of posting (GETting) data>
+![Sensor Information Flow Diagram](https://github.com/abyrne55/air-quality-monitor/blob/master/doc/SensorInfoFlowchart.png)
 
 ## Product:
 Final deployment can be viewed @ https://airqual.burpg.space/
