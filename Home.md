@@ -19,7 +19,7 @@ For authentication, we implemented the django built-in authentication system. Us
 
 We utilized a javascript library called chart.js in order to plot the incoming data. The data for a given sensor is fed to the chart library, which constructs pretty graphs on the front end.
 
-Finally, in order to simulate a sensor, we wrote a simple python script. It randomly pings the API with sample data (between 0.0-100.0) on one of a few test sensors every 5-30 seconds. 
+In order to simulate a sensor, we wrote a simple python script. It randomly pings the API with sample data (between 0.0-100.0) on one of a few test sensors every 5-30 seconds. 
 
 In order to actually send data, a GET request is sent to the url:
 
@@ -29,3 +29,13 @@ along with an API key string and a decimal value. API keys are unique to each se
 
 ![Sensor Information Flow Diagram](https://github.com/abyrne55/air-quality-monitor/blob/master/doc/SensorInfoFlowchart.png)
 
+## Testing
+//todo
+
+## Agile Methods
+
+https://trello.com/b/Aoukhr8w/air-quality-monitor-ec463
+
+We found trello to be indispensable for keeping us organized and on task throughout this project. Using trello, we planned two sprints of 5 days each (evenly dividing the 10 days we had after initially meeting). We broke the project down into discrete tasks, decided on a logical order for the tasks to be completed, and were thus able to stay on schedule and both work on separate parts while monitoring each other's progress.
+
+We designated two pre-release candidates. The first was a bare-bones skeleton of a working sensor API and a simple webapp. The second was a more fleshed out version, with prettier looking html and the authentication functionality, but still missing tests and a sensor simulation.
