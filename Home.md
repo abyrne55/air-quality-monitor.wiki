@@ -25,6 +25,8 @@ Username: rhett
 
 Password: bostonuni
 
+**For self-installation instructions**, see [Installation](https://github.com/abyrne55/air-quality-monitor/wiki/Installation).
+
 ## Goals:
 The goal of this project was to create and deploy an application for air monitoring devices within the household. These theoretical devices are either temperature or humidity monitors. The application should allow secure logging in, receive data from a user's sensors, and plot that data in a friendly way. 
 
