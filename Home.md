@@ -52,6 +52,8 @@ along with an API key string and a decimal value. API keys are unique to each se
 ## Testing
 We wrote [unit tests](https://github.com/abyrne55/air-quality-monitor/blob/master/airqual/monitor/tests.py) inside the django app to test the functionalities of our webapp. Unit tests were created to test users, sensors, data, and the GUI. These test normal and abnormal inputs, so we can be sure that our webapp is functioning normally even when giving unexpected input. 
 
+To run our unit tests, follow the instructions on the [Installation](https://github.com/abyrne55/air-quality-monitor/wiki/Installation) page and then run `python3 manage.py test`.
+
 ## Agile Methods
 
 We found trello to be indispensable for keeping us organized and on task throughout this project. Using trello, we planned two sprints of 5 days each (evenly dividing the 10 days we had after initially meeting). We broke the project down into discrete tasks, decided on a logical order for the tasks to be completed, and were thus able to stay on schedule and both work on separate parts while monitoring each other's progress. Our trello board can be viewed at:
