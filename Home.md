@@ -34,8 +34,12 @@ along with an API key string and a decimal value. API keys are unique to each se
 
 ## Agile Methods
 
+We found trello to be indispensable for keeping us organized and on task throughout this project. Using trello, we planned two sprints of 5 days each (evenly dividing the 10 days we had after initially meeting). We broke the project down into discrete tasks, decided on a logical order for the tasks to be completed, and were thus able to stay on schedule and both work on separate parts while monitoring each other's progress. Our trello board can be viewed at:
+
 https://trello.com/b/Aoukhr8w/air-quality-monitor-ec463
 
-We found trello to be indispensable for keeping us organized and on task throughout this project. Using trello, we planned two sprints of 5 days each (evenly dividing the 10 days we had after initially meeting). We broke the project down into discrete tasks, decided on a logical order for the tasks to be completed, and were thus able to stay on schedule and both work on separate parts while monitoring each other's progress.
 
-We designated two pre-release candidates. The first was a bare-bones skeleton of a working sensor API and a simple webapp. The second was a more fleshed out version, with prettier looking html and the authentication functionality, but still missing tests and a sensor simulation.
+We designated two pre-release candidates. The first was a bare-bones skeleton of a working sensor API and a simple webapp. The second was a more fleshed out version, with prettier looking html and the authentication functionality, but still missing tests and a sensor simulation. Our prerelease candidates can be viewed at:
+
+https://github.com/abyrne55/air-quality-monitor/releases/tag/rc0
+https://github.com/abyrne55/air-quality-monitor/releases/tag/rc1
