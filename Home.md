@@ -12,17 +12,11 @@ We decided to use the django framework for this project. We thought that the pro
 
 The models we built are fairly simple. A *sensor* has a friendly name, an owner (a user on the site), an API key, a unit of measurement, and finally contains the data associated with it. For sanity, we also implemented a maximum and minimum value, defined by the user, which the sensor should operate within. If the sensor were to exceed these defined bounds, it would trigger a "malfunction" boolean, signifying that something has gone wrong.
 
-For authentication, we implemented the django built-in authentication system. Users can register on the website, and passwords are stored securely (hashed) in the backend. The admin user never has access to the raw text of a user's password, as this is unnecessary for authentication and unsecure.
+For authentication, we implemented the django built-in authentication system. Users can register on the website, and passwords are stored securely (hashed) in the backend. The admin user never has access to the raw text of a user's password, as this is unnecessary for authentication and unsecure. Users can register themselves, add sensors, view all of their own sensors, and view a plot of data from each sensor.
 
-- django website structure
-- js frontend for graphs
-- deploy
-- sensor simulate
+We utilized a javascript library called chart.js in order to plot the incoming data. The data for a given sensor is fed to the chart library, which constructs pretty graphs on the front end.
 
-## Usage:
-- url structure
-- users
-- sensors
+Finally, in order to simulate a sensor, we wrote a simple python script. It randomly pings the API with sample data (between 0.0-100.0) on one of a few test sensors every 5-30 seconds. 
 
 In order to actually post data, sensors use a GET request to the url:
 `<base url>/add/<sensor_id> `
@@ -31,5 +25,4 @@ along with an API key string and a decimal value. API keys are unique to each se
 <diagram of posting (GETting) data>
 
 ## Product:
-- final product can be viewed @ <url>
-(lets make a test user that gets live data every 10s or whatever, so that profs can view a working example)
+Final deployment can be viewed @ https://airqual.burpg.space/
