@@ -4,6 +4,9 @@
 - Anthony Byrne @abyrne55
 - Huzefa Mandviwala @HuzefaMandvi
 
+## Product:
+Final deployment can be viewed @ https://airqual.burpg.space/
+
 ## Goals:
 The goal of this project was to create and deploy an application for air monitoring devices within the household. These theoretical devices are either temperature or humidity monitors. The application should allow secure logging in, receive data from a user's sensors, and plot that data in a friendly way. 
 
@@ -26,5 +29,3 @@ along with an API key string and a decimal value. API keys are unique to each se
 
 ![Sensor Information Flow Diagram](https://github.com/abyrne55/air-quality-monitor/blob/master/doc/SensorInfoFlowchart.png)
 
-## Product:
-Final deployment can be viewed @ https://airqual.burpg.space/
