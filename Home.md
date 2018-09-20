@@ -30,7 +30,7 @@ along with an API key string and a decimal value. API keys are unique to each se
 ![Sensor Information Flow Diagram](https://github.com/abyrne55/air-quality-monitor/blob/master/doc/SensorInfoFlowchart.png)
 
 ## Testing
-//todo
+We wrote [unit tests](https://github.com/abyrne55/air-quality-monitor/blob/master/airqual/monitor/tests.py) inside the django app to test the functionalities of our webapp. Unit tests were created to test users, sensors, data, and the GUI. These test normal and abnormal inputs, so we can be sure that our webapp is functioning normally even when giving unexpected input. 
 
 ## Agile Methods
 
