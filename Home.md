@@ -41,5 +41,5 @@ https://trello.com/b/Aoukhr8w/air-quality-monitor-ec463
 
 We designated two pre-release candidates. The first was a bare-bones skeleton of a working sensor API and a simple webapp. The second was a more fleshed out version, with prettier looking html and the authentication functionality, but still missing tests and a sensor simulation. Our prerelease candidates can be viewed at:
 
-https://github.com/abyrne55/air-quality-monitor/releases/tag/rc0
-https://github.com/abyrne55/air-quality-monitor/releases/tag/rc1
+- https://github.com/abyrne55/air-quality-monitor/releases/tag/rc0
+- https://github.com/abyrne55/air-quality-monitor/releases/tag/rc1
